@@ -1,0 +1,15 @@
+com\scms\dao\CourseDAO.class
+com\scms\util\MetadataDemo.class
+com\scms\service\StudentService.class
+com\scms\dao\StudentDAO.class
+com\scms\model\Course.class
+com\scms\config\DBConfig.class
+com\scms\ui\StudentMenu.class
+com\scms\model\Student.class
+com\scms\model\Enrollment.class
+com\scms\util\ConsoleHelper.class
+com\scms\ui\AdminMenu.class
+com\scms\Main.class
+com\scms\service\EnrollmentService.class
+com\scms\dao\EnrollmentDAO.class
+com\scms\service\CourseService.class
